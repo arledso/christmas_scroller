@@ -1,7 +1,7 @@
 <script lang="ts">
-    let { children, class : className = "", ...rest } = $props();
+    let { children, id = "", class : className = "", ...rest } = $props();
 </script>
 
-<section class={className + " page"}>
+<section class={className + " page"} id={id}>
     {@render children?.()}
 </section>
