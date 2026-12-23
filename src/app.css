@@ -5,7 +5,6 @@
     color: #eee;
 }
 
-
 .wrapper {
     background: #222;
     color: #eee;
@@ -18,11 +17,7 @@
     scroll-snap-type: y mandatory;
 }
 
-:root {
-   height: full;
-}
-
-.wrapper > .page {
+.page {
     background: #6666ff22;
 
     display: flex;
@@ -35,12 +30,4 @@
 
     scroll-snap-align: start;
     scroll-snap-stop: always;
-}
-
-#page1 {
-    background: #0000ff;
-}
-
-#page2 {
-    background: #ff0000;
 }
