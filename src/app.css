@@ -5,23 +5,24 @@
     color: #eee;
 }
 
+
 .wrapper {
     background: #222;
     color: #eee;
 
     width: 100vw;
-    height: 100%;
+    height: 100vh;
 
+    overflow-x: hidden;
     overflow-y: scroll;
     scroll-snap-type: y mandatory;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
 }
 
-.page {
+:root {
+   height: full;
+}
+
+.wrapper > .page {
     background: #6666ff22;
 
     display: flex;
@@ -29,5 +30,17 @@
     align-items: center;
 
     width: 100vw;
-    height: 100vh;
+    min-height: 100vh;
+    max-height: 100vh;
+
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+#page1 {
+    background: #0000ff;
+}
+
+#page2 {
+    background: #ff0000;
 }
