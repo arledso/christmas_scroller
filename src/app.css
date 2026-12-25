@@ -50,7 +50,7 @@ p { font-size: 0.5rem; text-align: center; }
     height: 100vh;
 
     /*overflow-x: hidden;*/
-    overflow-x: scroll;
+    overflow-x: hidden;
     overflow-y: scroll;
     scroll-snap-type: y mandatory;
 }
