@@ -6,6 +6,10 @@
 <div class="vignette"></div>
 <main class="wrapper">
     <Page id="welcomepage">
+        <p class="top-note">made with the <span class="underline tiny">human inteligence</span>,
+            <br/> <i>given to me by God, my Father</i>
+
+        </p>
         <h1>Merry Christmas!</h1>
         <h2>Christ, our Lord, is born</h2>
     </Page>
@@ -25,7 +29,10 @@
         </p>
     </Page>
     <Page id="page5">
-        <p> Let us remind the world <span class="crossed-out">what</span> who <em>Christ</em>mas is about. </p>
+        <p> Let us remind the world <span class="crossed-out">what</span><br/>
+            <span class="highlighted">who</span><br/>
+            <span class="much-larger"> <em>Christ</em>mas is about.</span>
+        </p>
     </Page>
     <Page id="page6">
         <p>you <i class="underline">also</i> make Christmas special...</p>
