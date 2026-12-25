@@ -1,47 +1,28 @@
-# Svelte + TS + Vite
+# God is good.
 
-This template should help get you started developing with Svelte and TypeScript in Vite.
+Jesus Christ is born! What a wonderful thing. To those who do not know Him, my prayer today is that you may. Be it that you've heard of the Gospel before or never have, it's always a good time to come back to the One who loves you, even when nobody else seems to do the same.
 
-## Recommended IDE Setup
+## About the project and a disclosure on AI use.
 
-[VS Code](https://code.visualstudio.com/) + [Svelte](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode).
+In light of the Light of God, here is a small project of mine I made over roughly a day and a half by hand. No AI or agentic code was pushed to this repo, though, as has grown custom to anyone who needs to read documentation, it has been used sparingly (around 2-3 times) to look for existing solutions in different threads or certain properties.
 
-## Need an official Svelte framework?
+I pray I may be integral in what I do, and I pray that these words do not come to mock me. I believe we should value human work as much as possible! It is a precious thing. For this reason, I have made this choice. Please forgive any mistakes, and understand that this is a small project. The codebase isn't the best, but I tried to keep it somewhat clean for the needs of this project.
 
-Check out [SvelteKit](https://github.com/sveltejs/kit#readme), which is also powered by Vite. Deploy anywhere with its serverless-first approach and adapt to various platforms, with out of the box support for TypeScript, SCSS, and Less, and easily-added support for mdsvex, GraphQL, PostCSS, Tailwind CSS, and more.
+## How to run:
 
-## Technical considerations
+Inside a system already equipped with yarn, run ```yarn i``` and then ```yarn run dev``` to open a localhost session with the project.
 
-**Why use this over SvelteKit?**
+## Structure:
 
-- It brings its own routing solution which might not be preferable for some users.
-- It is first and foremost a framework that just happens to use Vite under the hood, not a Vite app.
+> `App.svelte` has the text and components displayed on the website
+> `app.css` has the styling for the project.
+> `./src/lib` provides a simple helper component for pages
+> `./src/assets` houses the image assets used for the project
 
-This template contains as little as possible to get started with Vite + TypeScript + Svelte, while taking into account the developer experience with regards to HMR and intellisense. It demonstrates capabilities on par with the other `create-vite` templates and is a good starting point for beginners dipping their toes into a Vite + Svelte project.
+> many other files exist, however these are the most relavent and most edited for anyone taking a look at the project or building off of it. The rest of the files are mostly just a basic Svelte + Vite.js configuration w/o much to talk about.
 
-Should you later need the extended capabilities and extensibility provided by SvelteKit, the template has been structured similarly to SvelteKit so that it is easy to migrate.
-
-**Why `global.d.ts` instead of `compilerOptions.types` inside `jsconfig.json` or `tsconfig.json`?**
-
-Setting `compilerOptions.types` shuts out all other types not explicitly listed in the configuration. Using triple-slash references keeps the default TypeScript setting of accepting type information from the entire workspace, while also adding `svelte` and `vite/client` type information.
-
-**Why include `.vscode/extensions.json`?**
-
-Other templates indirectly recommend extensions via the README, but this file allows VS Code to prompt the user to install the recommended extension upon opening the project.
-
-**Why enable `allowJs` in the TS template?**
-
-While `allowJs: false` would indeed prevent the use of `.js` files in the project, it does not prevent the use of JavaScript syntax in `.svelte` files. In addition, it would force `checkJs: false`, bringing the worst of both worlds: not being able to guarantee the entire codebase is TypeScript, and also having worse typechecking for the existing JavaScript. In addition, there are valid use cases in which a mixed codebase may be relevant.
-
-**Why is HMR not preserving my local component state?**
-
-HMR state preservation comes with a number of gotchas! It has been disabled by default in both `svelte-hmr` and `@sveltejs/vite-plugin-svelte` due to its often surprising behavior. You can read the details [here](https://github.com/rixo/svelte-hmr#svelte-hmr).
-
-If you have state that's important to retain within a component, consider creating an external store which would not be replaced by HMR.
-
-```ts
-// store.ts
-// An extremely simple external store
-import { writable } from 'svelte/store'
-export default writable(0)
-```
+## Notes:
+- this project is built with yarn.
+- certain resolutions are not accounted for in the semi-responsive design of this project
+- project was build for vertical aspect ratios and tailored to specific cellphone models. A better styling could be done, but I hope this suffices for today. If anyone would like to contribute, they may, though I probably won't look at this for a bit!
+- God is good :) if you ever feel curious, consider downloading the Bible app or joining a trusted, biblical church, and do pray about it if you do! God is good, Christ is Lord! Amen
