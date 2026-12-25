@@ -10,7 +10,7 @@ I pray I may be integral in what I do, and I pray that these words do not come t
 
 ## How to run:
 
-Inside a system already equipped with yarn, run ```yarn i``` and then ```yarn run dev``` to open a localhost session with the project.
+Inside a system already equipped with yarn, run ```yarn install``` and then ```yarn run dev``` to open a localhost session with the project.
 
 ## Structure:
 
