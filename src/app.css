@@ -23,7 +23,8 @@
     margin: 0px;
     padding: 0px;
     font-size: 1rem;
-    font-family: "Crimson Text", serif;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
 }
 
 b { font-size: 1.2em }
