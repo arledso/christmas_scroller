@@ -1,16 +1,32 @@
 :root {
-    font-size: 26px;
+    font-size: 60px;
 }
 
+@media (max-width: 480px) {
+    :root {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 340px) {
+    :root {
+        font-size: 26px;
+    }
+}
+
+@media (min-width: 900px) {
+    :root {
+        font-size: 82px;
+    }
+}
 * {
     margin: 0px;
     padding: 0px;
     font-size: 1rem;
-    color: #eee;
 }
 
 b { font-size: 1.2em }
-it { font-size: 1.2em }
+i { font-size: 1.0em }
 em { font-size: 1.2em }
 strong { font-size: 1.1em }
 h1 { font-size: 1.1rem; }
@@ -41,6 +57,7 @@ p { font-size: 0.5rem; text-align: center; }
 
 .page {
     background: #6666ff22;
+    color: #eee;
     padding: 16px;
 
     display: flex;
@@ -56,4 +73,114 @@ p { font-size: 0.5rem; text-align: center; }
 
     scroll-snap-align: start;
     scroll-snap-stop: always;
+}
+
+#welcomepage {
+    background: #CC2936;
+    background: linear-gradient(180deg, #242423 0%, #CC2936 100%);
+}
+#page2 {
+    background: #CC2936;
+    background: linear-gradient(180deg, #CC2936 0%, #242423 100%);
+}
+#page3 {
+    background: #CC2936;
+    background: linear-gradient(180deg, #242423 5%, #333533 35%, #7A8450 70%, #F2F5FF 100%);
+}
+#page4 {
+    background: #CC2936;
+    background: linear-gradient(180deg, #F2F5FF 0%, #F2F5FA 100%);
+
+    color: #242423;
+}
+
+#page5 {
+    background: #CC2936;
+    background: linear-gradient(180deg, #F2F5FA 0%, #242423 100%);
+}
+
+#page6 {
+    background: #CC2936;
+    background: linear-gradient(180deg, #242423, #242423 100%);
+    padding: 16px;
+}
+
+#page7 {
+    background: #CC2936;
+    background: linear-gradient(180deg, #242423 78%, #585859 98%, #8B8D8F 99%, #F2F5FA 100%);
+}
+
+#page8 {
+    background: #CC2936;
+    background: linear-gradient(180deg, #F2F5FA, #F2F5FA 100%);
+    color: #242423;
+}
+#page9 {
+    background: #CC2936;
+    background: linear-gradient(180deg, #F2F5FA, #F2F5FA 100%);
+    color: #242423;
+}
+
+.vignette {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 0 200px rgba(0,0,0,0.85) inset;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+@media (min-aspect-ratio: 1/1) {
+    .carrossel {
+        max-height: 25vh;
+        max-width: 35vw;
+    }
+}
+
+.carrossel {
+    width: 75%;
+    aspect-ratio: 5/2;
+
+    display: flex;
+    gap: 0.5rem;
+
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+    scroll-snap-stop: always;
+}
+
+.carrossel-element {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+
+    scroll-snap-align: center;
+
+    box-sizing: border-box;
+    padding: 8px;
+    min-width: 85%;
+    height: auto;
+
+    background: #CC2936;
+    background: linear-gradient(45deg, #242423, #333533 100%);
+
+    border-style: solid;
+    border-color: #283028;
+    border-width: 0 0 0 1px; /* 25px top, 10px right, 4px bottom and 35px left */
+    border-radius: 4px 2px 2px 3px;
+
+   scrollbar-track-color: transparent;
+}
+
+.carrossel-element > p {
+    font-size: 0.425rem;
+    text-align: start;
+}
+
+#image {
+    aspect-ratio: 1;
+    width: 150%;
 }
