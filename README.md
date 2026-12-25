@@ -12,6 +12,10 @@ I pray I may be integral in what I do, and I pray that these words do not come t
 
 Inside a system already equipped with yarn, run ```yarn install``` and then ```yarn run dev``` to open a localhost session with the project.
 
+## How to deploy on github pages:
+
+Using gh-pages (installed with the project), you may upload files to the `gh-pages` branch on github. This is automated with `yarn run build && yarn run deploy`. This way, github pages can update with the project. In the future, this could become some sort of github action.
+
 ## Structure:
 
 > `App.svelte` has the text and components displayed on the website
