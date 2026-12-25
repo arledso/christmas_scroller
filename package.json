@@ -3,11 +3,13 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://arledso.github.io/christmas_scroller",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json"
+    "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json",
+    "deploy": "gh-pages -d dist"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
@@ -17,5 +19,8 @@
     "svelte-check": "^4.8.1",
     "typescript": "~6.0.3",
     "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
